@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="منصة المرشد التقني للفنيين ومراكز صيانة الهواتف: فحص توافق قطع الغيار والآيسيهات، مواصفات الأجهزة، سجل الهواتف المفقودة IMEI، الفواتير والديون، محول الكيبورد لفك القفل وFRP، وخدمات السوفتوير." />
+  <title>المرشد التقني | الدليل الفني الشامل لصيانة وبرمجة الهواتف</title>
+
+  <!-- الخطوط: Cairo للنصوص + JetBrains Mono للأكواد التقنية -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F48907' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z'/%3E%3C/svg%3E" />
+</head>
+<body class="theme-dark">
+  <div class="app-shell">
+
+    <!-- ==================== الهيدر العلوي ==================== -->
+    <header class="site-header">
+      <div class="container header-row">
+        <!-- شعار التطبيق -->
+        <button class="brand-btn" data-action="goto" data-tab="home" type="button">
+          <div class="brand-logo" id="brand-logo"></div>
+          <div>
+            <div class="brand-title-row">
+              <h1 class="brand-title">المرشد التقني</h1>
+              <span class="brand-badge">Tech Guide</span>
+            </div>
+            <p class="brand-sub">الدليل الفني الشامل للفنيين ومراكز الصيانة</p>
+          </div>
+        </button>
+
+        <!-- تنقّل الديسكتوب -->
+        <nav class="nav-pills" id="nav-pills"></nav>
+
+        <!-- أزرار التحكم -->
+        <div class="header-actions">
+          <button class="icon-btn" data-action="open-notifications" type="button" title="الإشعارات">
+            <span id="bell-icon"></span>
+            <span class="notif-count hidden" id="notif-count">0</span>
+          </button>
+          <button class="icon-btn" data-action="open-theme" type="button" title="تغيير اللون والمظهر">
+            <span id="palette-icon" class="accent-text"></span>
+          </button>
+          <button class="icon-btn" data-action="toggle-dark" type="button" title="الوضع الفاتح / الداكن">
+            <span id="theme-icon"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- شريط ثانوي للشاشات المتوسطة -->
+      <nav class="subnav no-scrollbar" id="subnav"></nav>
+    </header>
+
+    <!-- ==================== المحتوى ==================== -->
+    <main class="main-area">
+      <div class="container" id="view">
+        <div class="app-loading">
+          <div class="spin"></div>
+          <p class="small font-bold">جاري تحميل المرشد التقني...</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- ==================== التنقّل السفلي (الموبايل) ==================== -->
+    <nav class="mobile-dock" id="mobile-dock"></nav>
+  </div>
+
+  <!-- طبقات النوافذ والدرج -->
+  <div id="overlay-root"></div>
+
+  <!-- التنبيه العائم -->
+  <div id="toast-root"></div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
